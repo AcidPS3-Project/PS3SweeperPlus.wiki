@@ -10,6 +10,7 @@ If you want to help this project in development, please request anything on an "
 - [GameJolt](https://gamejolt.com/games/ps3sweeperplus/1079903)
 - AcidPS3 Store already links to Github repo. (soon)
 - [PS3 World](https://ps3.world/homebrew-games#ps3sweeper) (not official upload here, but links to GameJolt page)
+
 Please do NOT download this game elsewhere, since it MIGHT contain malware.
 
 > [!NOTE]
