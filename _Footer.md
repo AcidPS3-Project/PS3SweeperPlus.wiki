@@ -1,0 +1,1 @@
+*PS3Sweeper+ is not an official product of neither Jorel Simpson or Sony Computer Entertainment.*
