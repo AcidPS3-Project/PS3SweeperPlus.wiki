@@ -8,7 +8,7 @@ If you want to help this project in development, please request anything on an "
 - Github (you are here.)
 - [Itch.io](https://acidnt31.itch.io/ps3sweeper-plus)
 - [GameJolt](https://gamejolt.com/games/ps3sweeperplus/1079903)
-- AcidPS3 Store already links to Github repo. (soon)
+- AcidPS3 Store already links to Github repo.
 - [PS3 World](https://ps3.world/homebrew-games#ps3sweeper) (not official upload here, but links to GameJolt page)
 
 Please do NOT download this game elsewhere, since it MIGHT contain malware.
@@ -19,7 +19,7 @@ Please do NOT download this game elsewhere, since it MIGHT contain malware.
 
 # How to install it on your PS3 system?
 1. Make sure you have CFW or HEN compatible PS3. Not compatible with HAN due to it's unavailability to install Homebrew games, so please note!!
-2. Download the Latest build from [releases](https://github.com/AcidPS3-Project/PS3SweeperPlus/releases) tab. You currently can't do it since I just open-sourced it. Please, wait.
+2. Download the Latest build from [releases](https://github.com/AcidPS3-Project/PS3SweeperPlus/releases) tab.
 3. Send the PKG to your PS3 via FTP or USB. I hope you know how to do it.
 4. Install it as a normal PKG file for PS3...
 5. Done!
